@@ -1,0 +1,101 @@
+{
+  "name": "egm-office-theme-pack",
+  "displayName": "EGM Office: theme pack",
+  "description": "Extra room themes for EGM Office: a mine, a car race, stadium games, a cyberpunk city, a beehive, a restaurant kitchen and a steam workshop.",
+  "version": "1.0.0",
+  "publisher": "bastlam",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bastlam/egm-office-theme_pack"
+  },
+  "private": true,
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "screenshots": "node tools/screenshots.mjs",
+    "package": "python tools/build_vsix.py"
+  },
+  "egmOffice": {
+    "themesApi": 1,
+    "themes": [
+      {
+        "id": "mine",
+        "file": "themes/mine.js",
+        "label": {
+          "en": "Mine",
+          "fr": "Mine",
+          "es": "Mina",
+          "de": "Bergwerk"
+        }
+      },
+      {
+        "id": "racing",
+        "file": "themes/racing.js",
+        "label": {
+          "en": "Car race",
+          "fr": "Course de voitures",
+          "es": "Carrera de coches",
+          "de": "Autorennen"
+        }
+      },
+      {
+        "id": "stadium",
+        "file": "themes/stadium.js",
+        "label": {
+          "en": "Stadium games",
+          "fr": "Jeux du stade",
+          "es": "Juegos del estadio",
+          "de": "Stadionspiele"
+        }
+      },
+      {
+        "id": "cyberpunk",
+        "file": "themes/cyberpunk.js",
+        "label": {
+          "en": "Cyberpunk",
+          "fr": "Cyberpunk",
+          "es": "Cyberpunk",
+          "de": "Cyberpunk"
+        }
+      },
+      {
+        "id": "hive",
+        "file": "themes/hive.js",
+        "label": {
+          "en": "Beehive",
+          "fr": "Ruche",
+          "es": "Colmena",
+          "de": "Bienenstock"
+        }
+      },
+      {
+        "id": "kitchen",
+        "file": "themes/kitchen.js",
+        "label": {
+          "en": "Restaurant kitchen",
+          "fr": "Cuisine de restaurant",
+          "es": "Cocina de restaurante",
+          "de": "Restaurantküche"
+        }
+      },
+      {
+        "id": "steampunk",
+        "file": "themes/steampunk.js",
+        "label": {
+          "en": "Steam workshop",
+          "fr": "Atelier à vapeur",
+          "es": "Taller de vapor",
+          "de": "Dampfwerkstatt"
+        }
+      }
+    ]
+  }
+}

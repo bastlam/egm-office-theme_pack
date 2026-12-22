@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EGM Office theme pack: gallery</title>
+<style>
+  body { background: #1e1e24; color: #ddd; font: 14px system-ui, sans-serif; margin: 16px; }
+  h2 { font-size: 15px; margin: 18px 0 6px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; }
+  canvas { image-rendering: pixelated; width: 640px; height: 368px; border: 1px solid #444; }
+  label { margin-right: 12px; }
+</style>
+</head>
+<body>
+<!-- Serve this pack's folder (python -m http.server 8767 --bind 127.0.0.1) and EGM Office's
+     office/ folder (its egm-office-preview launch config, port 8765), then open
+     http://127.0.0.1:8767/dev/gallery.html. ?theme=<id> shows one theme only; ?media=<url> points
+     at another copy of EGM Office's media folder. -->
+<div>
+  <label><input type="checkbox" id="lit" checked> lights on (stage colour)</label>
+  <label><input type="checkbox" id="read"> reports read</label>
+</div>
+<div id="themes"></div>
+<script>
+(async function () {
+  const params = new URLSearchParams(location.search);
+  const media = params.get('media') ?? 'http://127.0.0.1:8765/media/';
+  const load = (src) => new Promise((ok, ko) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; document.body.appendChild(s); });
+  await load(`${media}sprites.js`);
+  await load(`${media}themes/kit.js`);
+  const pkg = await (await fetch('../package.json', { cache: 'reload' })).json();
+  const source = `${pkg.publisher}.${pkg.name}`;
+  const only = params.get('theme');
+  const themes = pkg.egmOffice.themes.filter((t) => !only || t.id === only);
+  for (const t of themes) {
+    window.EGMThemeSource = source;
+    await load(`../${t.file}?${Date.now()}`);
+    window.EGMThemeSource = undefined;
+  }
+  const S = window.EGMSprites;
+  const LENS = ['#4f8fe8', '#b35fe0', '#2fb5a3', '#e0524f', '#e0a03c', '#e86fb4', '#5bb34a', '#6f7de0'];
+  const DESKS = [[48, 104], [112, 104], [208, 104], [272, 104], [48, 150], [112, 150], [208, 150], [272, 150]];
+  const views = [];
+  const root = document.getElementById('themes');
+  for (const t of themes) {
+    const h = document.createElement('h2'); h.textContent = `${t.label.fr ?? t.id} (${t.id})`; root.appendChild(h);
+    const row = document.createElement('div'); row.className = 'row'; root.appendChild(row);
+    for (const night of [0, 1]) {
+      const c = document.createElement('canvas'); c.width = 320; c.height = 184; row.appendChild(c);
+      views.push({ name: `${source}/${t.id}`, ctx: c.getContext('2d'), night });
+    }
+  }
+  function draw(v, time) {
+    const { ctx, night } = v;
+    S.setTheme(v.name);
+    const D = S.decor();
+    const lit = document.getElementById('lit').checked && !night;
+    const read = document.getElementById('read').checked;
+    const light = lit ? { color: '#f5b83d', strength: 1 } : null;
+    D.floor(ctx, 320, 184, 40); D.wall(ctx, 320, 40, night);
+    D.aquarium(ctx, 140, 10, time);
+    for (const x of [60, 120, 200, 262]) D.lamp(ctx, x, light, time);
+    D.rug(ctx, 136, 52, 48, 26);
+    D.plant(ctx, 4, 42); D.plant(ctx, 304, 42); D.plant(ctx, 4, 162); D.plant(ctx, 304, 162);
+    D.door(ctx, 148, 174);
+    if (night) {
+      ctx.globalAlpha = 0.5; ctx.fillStyle = D.night; ctx.fillRect(0, 40, 320, 144);
+      ctx.globalAlpha = 0.35; ctx.fillRect(0, 0, 320, 40); ctx.globalAlpha = 1;
+    }
+    D.chair(ctx, 160, 64);
+    S.elephant(ctx, 160, 62, night ? 'sleep' : 'typing', time);
+    D.desk(ctx, 160, 62, S.P.gold, !night, time);
+    DESKS.forEach(([x, y], i) => {
+      D.chair(ctx, x, y);
+      if (i % 2 === 0) S.goldfish(ctx, x, y - 2, LENS[i], 'down', false, true, time, 1);
+      D.desk(ctx, x, y, LENS[i], !night && i % 2 === 0, time);
+      if (i % 2) S.envelope(ctx, x - 4, y - 4, read, time);
+    });
+    // Walking around: the Elephant, two Goldfish, Willy standing and fallen.
+    const dirs = ['down', 'left', 'up', 'right'];
+    const dir = dirs[Math.floor(time / 1500) % 4];
+    S.elephant(ctx, 160, 130, 'idle', time, { dir, moving: true });
+    S.goldfish(ctx, 80, 128, LENS[1], dir, true, false, time, 1);
+    S.goldfish(ctx, 240, 128, LENS[3], dir, true, false, time, 1);
+    S.dunce(ctx, 30, 90, dir, true, false, time, night === 1);
+    S.dunceFallen(ctx, 290, 92, Math.floor(time / 3000) % 2 ? 'left' : 'right', time);
+  }
+  (function frame(time) { for (const v of views) draw(v, time); requestAnimationFrame(frame); }(0));
+}());
+</script>
+</body>
+</html>
