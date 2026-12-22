@@ -1,8 +1,8 @@
 {
   "name": "egm-office-theme-pack",
   "displayName": "EGM Office: theme pack",
-  "description": "Extra room themes for EGM Office: a mine, a car race, stadium games, a cyberpunk city, a beehive, a restaurant kitchen, a steam workshop, a funfair, a night train and a Japanese garden.",
-  "version": "1.1.0",
+  "description": "Extra room themes for EGM Office: a forest, a spaceship, a fantasy school of magic, the sea floor, a pirate ship, a construction site, a mountain chalet, the Far West, a mine, a car race, stadium games, a cyberpunk city, a beehive, a restaurant kitchen, a steam workshop, a funfair, a night train, a Japanese garden, the pack ice and ancient Egypt.",
+  "version": "1.2.0",
   "publisher": "bastlam",
   "repository": {
     "type": "git",
@@ -26,6 +26,86 @@
   "egmOffice": {
     "themesApi": 1,
     "themes": [
+      {
+        "id": "forest",
+        "file": "themes/forest.js",
+        "label": {
+          "en": "Forest",
+          "fr": "Forêt",
+          "es": "Bosque",
+          "de": "Wald"
+        }
+      },
+      {
+        "id": "space",
+        "file": "themes/space.js",
+        "label": {
+          "en": "Spaceship",
+          "fr": "Vaisseau spatial",
+          "es": "Nave espacial",
+          "de": "Raumschiff"
+        }
+      },
+      {
+        "id": "fantasy",
+        "file": "themes/fantasy.js",
+        "label": {
+          "en": "Medieval fantasy",
+          "fr": "Moyen Âge fantasy",
+          "es": "Fantasía medieval",
+          "de": "Mittelalter-Fantasy"
+        }
+      },
+      {
+        "id": "ocean",
+        "file": "themes/ocean.js",
+        "label": {
+          "en": "Under the sea",
+          "fr": "Fond marin",
+          "es": "Fondo marino",
+          "de": "Meeresgrund"
+        }
+      },
+      {
+        "id": "pirate",
+        "file": "themes/pirate.js",
+        "label": {
+          "en": "Pirate ship",
+          "fr": "Navire pirate",
+          "es": "Barco pirata",
+          "de": "Piratenschiff"
+        }
+      },
+      {
+        "id": "construction",
+        "file": "themes/construction.js",
+        "label": {
+          "en": "Construction site",
+          "fr": "Chantier",
+          "es": "Obra",
+          "de": "Baustelle"
+        }
+      },
+      {
+        "id": "mountain",
+        "file": "themes/mountain.js",
+        "label": {
+          "en": "Mountain",
+          "fr": "Montagne",
+          "es": "Montaña",
+          "de": "Berge"
+        }
+      },
+      {
+        "id": "farwest",
+        "file": "themes/farwest.js",
+        "label": {
+          "en": "Far West",
+          "fr": "Far West",
+          "es": "Lejano Oeste",
+          "de": "Wilder Westen"
+        }
+      },
       {
         "id": "mine",
         "file": "themes/mine.js",
@@ -124,6 +204,26 @@
           "fr": "Jardin japonais",
           "es": "Jardín japonés",
           "de": "Japanischer Garten"
+        }
+      },
+      {
+        "id": "polar",
+        "file": "themes/polar.js",
+        "label": {
+          "en": "Pack ice",
+          "fr": "Banquise",
+          "es": "Banquisa",
+          "de": "Packeis"
+        }
+      },
+      {
+        "id": "egypt",
+        "file": "themes/egypt.js",
+        "label": {
+          "en": "Ancient Egypt",
+          "fr": "Égypte antique",
+          "es": "Antiguo Egipto",
+          "de": "Altes Ägypten"
         }
       }
     ]

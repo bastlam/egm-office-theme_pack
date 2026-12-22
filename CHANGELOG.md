@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## 1.2.0 — 2026-12-22
+
+- Deux nouvelles pièces : Banquise (Willy en ours blanc) et Égypte antique (Willy en sphinx).
+- Les huit pièces qu'EGM Office embarquait passent dans le pack : Forêt, Vaisseau spatial,
+  Moyen Âge fantasy, Fond marin, Navire pirate, Chantier, Montagne et Far West.
+- La release publie `SHA256SUMS` à côté du VSIX : EGM Office le vérifie avant d'installer le
+  pack depuis « Plus de thèmes… ».
+
 ## 1.1.0 — 2026-12-22
 
 - Trois nouvelles pièces : Fête foraine, Train de nuit et Jardin japonais (Willy en tanuki).

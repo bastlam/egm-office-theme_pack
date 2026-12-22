@@ -40,6 +40,9 @@ jobs:
       - name: Build the VSIX
         working-directory: theme
         run: python tools/build_vsix.py
+      - name: Checksums (EGM Office checks them before installing the pack)
+        working-directory: theme/dist
+        run: sha256sum *.vsix > SHA256SUMS
       - uses: actions/attest-build-provenance@v2
         with:
           subject-path: theme/dist/*.vsix
@@ -49,4 +52,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           notes=$(awk -v v="${GITHUB_REF_NAME#v}" '$0 ~ "^## "v" " {on=1; next} /^## / {on=0} on' CHANGELOG.md)
-          gh release create "$GITHUB_REF_NAME" dist/*.vsix --title "Pack de thèmes ${GITHUB_REF_NAME}" --notes "${notes:-Version ${GITHUB_REF_NAME}}"
+          gh release create "$GITHUB_REF_NAME" dist/*.vsix dist/SHA256SUMS --title "Pack de thèmes ${GITHUB_REF_NAME}" --notes "${notes:-Version ${GITHUB_REF_NAME}}"
