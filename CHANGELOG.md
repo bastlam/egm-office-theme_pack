@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 1.1.0 — 2026-12-22
+
+- Trois nouvelles pièces : Fête foraine, Train de nuit et Jardin japonais (Willy en tanuki).
+
 ## 1.0.0 — 2026-12-22
 
 - Première version : sept pièces pour EGM Office, Mine, Course de voitures, Jeux du stade,

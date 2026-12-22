@@ -1,6 +1,6 @@
 # EGM Office – Pack de thèmes
 
-Sept pièces de plus pour [EGM Office](https://github.com/bastlam/egm-vscode-copilot),
+Dix pièces de plus pour [EGM Office](https://github.com/bastlam/egm-vscode-copilot),
 l'extension VS Code qui anime les revues EGM. Chacune redessine le décor, costume l'éléphant,
 les goldfish et Willy, et a ses propres rapports sur les bureaux. Les déplacements restent ceux
 du bureau classique.
@@ -14,6 +14,9 @@ du bureau classique.
 | **Ruche** — l'intérieur d'une ruche géante : alvéoles de miel, de cire et de larves, trou sur le pré (les étoiles la nuit), traînée de miel jusqu'à l'entrée, goutte de rosée pour le goldfish. Les bureaux sont en cire, une alvéole de miel en guise d'écran. L'éléphant en reine, les goldfish en ouvrières, Willy en apiculteur. Rapports : des pots de miel. | ![Ruche](https://raw.githubusercontent.com/bastlam/egm-office-theme_pack/main/docs/hive.png) |
 | **Cuisine de restaurant** — une cuisine en plein service : hotte et casseroles en cuivre, passe et bons de commande sous les lampes chauffantes, étagères d'épices, tomettes rouges, vivier. Sur chaque poste, une marmite s'allume d'une flamme bleue pendant le travail. L'éléphant en chef à toque, les goldfish en commis, Willy en petite souris cuisinière. Rapports : des bons de commande. | ![Cuisine de restaurant](https://raw.githubusercontent.com/bastlam/egm-office-theme_pack/main/docs/kitchen.png) |
 | **Atelier à vapeur** — l'atelier d'un inventeur : brique, tuyaux de laiton, engrenages et manomètres, fenêtre sur une ville de cheminées et son dirigeable, cuve rivetée, tapis d'Orient. Les bureaux sont des établis dont la machine en laiton tourne pendant le travail. L'éléphant en maître inventeur (haut-de-forme, lunettes), les goldfish en apprentis, Willy en jeune mécano à casquette-hélice. Rapports : des capsules de pneumatique. | ![Atelier à vapeur](https://raw.githubusercontent.com/bastlam/egm-office-theme_pack/main/docs/steampunk.png) |
+| **Fête foraine** — une fête foraine à la tombée du jour : grande roue, manège, stands rayés et guirlandes d'ampoules, herbe piétinée, allée de sciure et passerelle de planches jusqu'à l'arche d'entrée. Le goldfish vit dans le bocal gagné à la pêche aux canards, et la pêche aux canards sert de tapis. Les bureaux sont des stands de jeu dont le tableau de score clignote pendant le travail. L'éléphant en bonimenteur (canotier, gilet rayé, nœud papillon), les goldfish en visiteurs avec leur barbe à papa, Willy en clown. Rapports : des tickets de manège. | ![Fête foraine](https://raw.githubusercontent.com/bastlam/egm-office-theme_pack/main/docs/funfair.png) |
+| **Train de nuit** — un wagon-restaurant ancien : boiseries marquetées, porte-bagages en laiton, et par les fenêtres la campagne au crépuscule, un village et sa petite gare, puis la lune et les lumières des fermes la nuit. L'eau du bac du goldfish penche au rythme du train. Les bureaux sont des tables à nappe blanche dont la lampe verte s'allume pendant le travail, à côté d'un thé qui fume. L'éléphant en contrôleur, les goldfish en voyageurs, Willy en bagagiste. Rapports : des billets de train. | ![Train de nuit](https://raw.githubusercontent.com/bastlam/egm-office-theme_pack/main/docs/nighttrain.png) |
+| **Jardin japonais** — un jardin au printemps : cerisiers en fleurs derrière un mur couvert de tuiles, bambous, montagnes dans la brume, puis la pleine lune et les lanternes de pierre allumées la nuit. Gravier ratissé et pas japonais jusqu'au portail. Le goldfish nage dans un bassin de pierre avec ses nénuphars, et un tatami sert de tapis. Les bureaux sont des tables basses avec rouleau, pierre à encre et lanterne de papier qui s'allume pendant le travail. L'éléphant en jardinier en chef, les goldfish en apprentis, Willy en tanuki au chapeau de paille. Rapports : des grues en papier. | ![Jardin japonais](https://raw.githubusercontent.com/bastlam/egm-office-theme_pack/main/docs/japanesegarden.png) |
 
 Chaque pièce a aussi sa nuit, quand le bureau s'endort à la fin d'une action.
 
@@ -32,7 +35,7 @@ L'installation ne change rien d'elle-même : les thèmes sont proposés, jamais 
 « Aléatoire » peut aussi les tirer. Le choix est enregistré dans les réglages `egmOffice.theme`
 (« Thème d'une extension ») et `egmOffice.extensionTheme`
 (`bastlam.egm-office-theme-pack/<thème>` : `mine`, `racing`, `stadium`, `cyberpunk`, `hive`,
-`kitchen`, `steampunk`).
+`kitchen`, `steampunk`, `funfair`, `nighttrain`, `japanesegarden`).
 
 ## Développer
 

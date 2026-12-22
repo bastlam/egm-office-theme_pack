@@ -1,8 +1,8 @@
 {
   "name": "egm-office-theme-pack",
   "displayName": "EGM Office: theme pack",
-  "description": "Extra room themes for EGM Office: a mine, a car race, stadium games, a cyberpunk city, a beehive, a restaurant kitchen and a steam workshop.",
-  "version": "1.0.0",
+  "description": "Extra room themes for EGM Office: a mine, a car race, stadium games, a cyberpunk city, a beehive, a restaurant kitchen, a steam workshop, a funfair, a night train and a Japanese garden.",
+  "version": "1.1.0",
   "publisher": "bastlam",
   "repository": {
     "type": "git",
@@ -94,6 +94,36 @@
           "fr": "Atelier à vapeur",
           "es": "Taller de vapor",
           "de": "Dampfwerkstatt"
+        }
+      },
+      {
+        "id": "funfair",
+        "file": "themes/funfair.js",
+        "label": {
+          "en": "Funfair",
+          "fr": "Fête foraine",
+          "es": "Feria",
+          "de": "Jahrmarkt"
+        }
+      },
+      {
+        "id": "nighttrain",
+        "file": "themes/nighttrain.js",
+        "label": {
+          "en": "Night train",
+          "fr": "Train de nuit",
+          "es": "Tren nocturno",
+          "de": "Nachtzug"
+        }
+      },
+      {
+        "id": "japanesegarden",
+        "file": "themes/japanesegarden.js",
+        "label": {
+          "en": "Japanese garden",
+          "fr": "Jardin japonais",
+          "es": "Jardín japonés",
+          "de": "Japanischer Garten"
         }
       }
     ]
