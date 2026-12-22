@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 1.3.0 — 2026-12-22
+
+- Nouvelle pièce : Casino (Willy en petit magicien).
+- Le README décrit chaque pièce en français et en anglais.
+
 ## 1.2.0 — 2026-12-22
 
 - Deux nouvelles pièces : Banquise (Willy en ours blanc) et Égypte antique (Willy en sphinx).

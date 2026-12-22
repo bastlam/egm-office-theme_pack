@@ -1,8 +1,8 @@
 {
   "name": "egm-office-theme-pack",
   "displayName": "EGM Office: theme pack",
-  "description": "Extra room themes for EGM Office: a forest, a spaceship, a fantasy school of magic, the sea floor, a pirate ship, a construction site, a mountain chalet, the Far West, a mine, a car race, stadium games, a cyberpunk city, a beehive, a restaurant kitchen, a steam workshop, a funfair, a night train, a Japanese garden, the pack ice and ancient Egypt.",
-  "version": "1.2.0",
+  "description": "Extra room themes for EGM Office: a forest, a spaceship, a fantasy school of magic, the sea floor, a pirate ship, a construction site, a mountain chalet, the Far West, a mine, a car race, stadium games, a cyberpunk city, a beehive, a restaurant kitchen, a steam workshop, a funfair, a night train, a Japanese garden, the pack ice, ancient Egypt and a casino.",
+  "version": "1.3.0",
   "publisher": "bastlam",
   "repository": {
     "type": "git",
@@ -224,6 +224,16 @@
           "fr": "Égypte antique",
           "es": "Antiguo Egipto",
           "de": "Altes Ägypten"
+        }
+      },
+      {
+        "id": "casino",
+        "file": "themes/casino.js",
+        "label": {
+          "en": "Casino",
+          "fr": "Casino",
+          "es": "Casino",
+          "de": "Kasino"
         }
       }
     ]
