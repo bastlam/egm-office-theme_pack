@@ -14,7 +14,9 @@ def build(destination=None):
     package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
     files = {"package.json": (ROOT / "package.json").read_bytes(), "README.md": (ROOT / "README.md").read_bytes()}
     for theme in package["egmOffice"]["themes"]:
-        files[theme["file"]] = (ROOT / theme["file"]).read_bytes()
+        for key in ("file", "vector"):  # the pixel room, and its vector version when it has one
+            if key in theme:
+                files[theme[key]] = (ROOT / theme[key]).read_bytes()
     destination = Path(destination or ROOT / "dist" / f"{package['name']}-{package['version']}.vsix")
     destination.parent.mkdir(parents=True, exist_ok=True)
     manifest = f"""<?xml version="1.0" encoding="utf-8"?>
