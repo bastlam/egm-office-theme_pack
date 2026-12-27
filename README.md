@@ -87,8 +87,8 @@ L'installation ne change rien d'elle-même : les thèmes sont proposés, jamais 
   `node tools/vector-shots.mjs [id]` régénère `docs/vector/<id>.png` avec Chrome ou Edge sans
   fenêtre ; `--night` et `--poses` écrivent la nuit et les personnages dans toutes leurs poses dans
   `dev/shots/` (non suivi). La page [`dev/vector.html`](dev/vector.html) dessine une pièce
-  vectorielle comme EGM Office. Le vectoriel demande la branche `dev` d'EGM Office (voisine ou
-  `EGM_OFFICE_MEDIA`).
+  vectorielle comme EGM Office. Le vectoriel demande une version d'EGM Office qui a le dessin
+  vectoriel (voisine ou `EGM_OFFICE_MEDIA`).
 - VSIX : `python tools/build_vsix.py` → `dist/egm-office-theme-pack-<version>.vsix`.
 - Release : montez `version` dans `package.json`, complétez le CHANGELOG, puis poussez un tag
   `vX.Y.Z`. Le workflow [Release](.github/workflows/release.yml) teste, construit le VSIX, le

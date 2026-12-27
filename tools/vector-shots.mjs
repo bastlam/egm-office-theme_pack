@@ -2,7 +2,7 @@
 //   node tools/vector-shots.mjs [id] [--night] [--poses]
 // By day: docs/vector/<id>.png (the README's pictures). --night and --poses: dev/shots/<id>-night.png
 // and dev/shots/<id>-poses.png, for checking (not committed). EGM Office's media folder:
-// EGM_OFFICE_MEDIA or ../egm-vscode-copilot/office/media (it must have the vector drawing: branch dev).
+// EGM_OFFICE_MEDIA or ../egm-vscode-copilot/office/media (it must have the vector drawing).
 // The browser: CHROME, else the usual places of Chrome and Edge.
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync } from 'node:fs';
@@ -13,7 +13,7 @@ import { pathToFileURL } from 'node:url';
 const root = resolve(import.meta.dirname, '..');
 const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
 const media = resolve(process.env.EGM_OFFICE_MEDIA ?? join(root, '..', 'egm-vscode-copilot', 'office', 'media'));
-if (!existsSync(join(media, 'vector-sprites.js'))) throw new Error(`no vector-sprites.js in ${media}: set EGM_OFFICE_MEDIA to EGM Office's office/media (branch dev)`);
+if (!existsSync(join(media, 'vector-sprites.js'))) throw new Error(`no vector-sprites.js in ${media}: set EGM_OFFICE_MEDIA to EGM Office's office/media`);
 
 const browser = [
   process.env.CHROME,
