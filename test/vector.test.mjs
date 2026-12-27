@@ -1,7 +1,7 @@
 // Checks the vector rooms (themes/vector/<id>.js) against EGM Office's vector-sprites.js, as its own
 // engine/vector.test.ts checks its offices: each room is filed under the extension id, draws every
 // piece and every character in every pose with finite numbers, and restores the canvas state.
-// EGM Office's media folder (branch dev): EGM_OFFICE_MEDIA, or a checkout next to this repository.
+// EGM Office's media folder: EGM_OFFICE_MEDIA, or a checkout next to this repository.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
@@ -59,7 +59,7 @@ function load() {
   return { S: window.EGMSprites, V: window.EGMVectorSprites };
 }
 
-test('EGM Office media folder has the vector drawing (branch dev)', () => {
+test('EGM Office media folder has the vector drawing', () => {
   assert.ok(existsSync(join(media, 'vector-sprites.js')), `set EGM_OFFICE_MEDIA (looked in ${media})`);
 });
 

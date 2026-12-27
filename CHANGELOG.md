@@ -7,7 +7,7 @@
   les pièces vectorielles des extensions). Dans certaines pièces, Willy devient un autre
   personnage, avec toutes ses animations.
 - Outils : `dev/vector.html` et `tools/vector-shots.mjs` (captures de jour, de nuit et des poses),
-  test des pièces vectorielles ; le CI lit la branche `dev` d'EGM Office.
+  test des pièces vectorielles.
 
 ## 1.3.0 — 2026-12-22
 

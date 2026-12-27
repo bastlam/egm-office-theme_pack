@@ -19,8 +19,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: bastlam/egm-vscode-copilot
-          # The vector drawing is on EGM Office's dev branch until it is merged into main.
-          ref: dev
           path: egm-vscode-copilot
       - uses: actions/setup-node@v4
         with:
