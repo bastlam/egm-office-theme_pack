@@ -38,14 +38,14 @@ Chaque pièce a aussi sa nuit, quand le bureau s'endort à la fin d'une action.
 
 **Deux dessins.** Chaque pièce existe en pixel art (première capture) et en vectoriel (seconde
 capture), lisse et net à toutes les tailles. Le réglage `egmOffice.renderer` d'EGM Office (« Style
-de dessin » dans la roue dentée) choisit l'un ou l'autre ; le vectoriel demande une version d'EGM
-Office qui lit les pièces vectorielles des extensions (pas encore publiée). Mêmes personnages,
+de dessin » dans la roue dentée) choisit l'un ou l'autre ; le vectoriel demande **EGM Office
+0.58.0 ou plus récent**, qui lit les pièces vectorielles des extensions. Mêmes personnages,
 mêmes déplacements, mêmes animations : dans certaines pièces, Willy devient un autre personnage
 (écureuil, robot, ours blanc, magicien…), dans les deux dessins.
 
 *Two drawings: every room is in pixel art (first picture) and in vector (second picture), smooth
-and sharp at any size. EGM Office's `egmOffice.renderer` setting picks one; vector needs a version
-of EGM Office that reads the vector rooms of extensions (not released yet).*
+and sharp at any size. EGM Office's `egmOffice.renderer` setting picks one; vector needs **EGM Office
+0.58.0 or later**, which reads the vector rooms of extensions.*
 
 ## Installer
 
@@ -87,8 +87,8 @@ L'installation ne change rien d'elle-même : les thèmes sont proposés, jamais 
   `node tools/vector-shots.mjs [id]` régénère `docs/vector/<id>.png` avec Chrome ou Edge sans
   fenêtre ; `--night` et `--poses` écrivent la nuit et les personnages dans toutes leurs poses dans
   `dev/shots/` (non suivi). La page [`dev/vector.html`](dev/vector.html) dessine une pièce
-  vectorielle comme EGM Office. Le vectoriel demande une version d'EGM Office qui a le dessin
-  vectoriel (voisine ou `EGM_OFFICE_MEDIA`).
+  vectorielle comme EGM Office. Le vectoriel demande EGM Office 0.58.0 ou plus récent
+  (checkout voisin ou `EGM_OFFICE_MEDIA`).
 - VSIX : `python tools/build_vsix.py` → `dist/egm-office-theme-pack-<version>.vsix`.
 - Release : montez `version` dans `package.json`, complétez le CHANGELOG, puis poussez un tag
   `vX.Y.Z`. Le workflow [Release](.github/workflows/release.yml) teste, construit le VSIX, le

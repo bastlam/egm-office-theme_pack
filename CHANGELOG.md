@@ -1,10 +1,10 @@
 # Journal des modifications
 
-## Non publié
+## 1.4.0 — 2026-12-27
 
 - Chaque pièce a sa version vectorielle (`themes/vector/<id>.js`), dessinée quand le réglage
-  `egmOffice.renderer` d'EGM Office est sur « Vectoriel » (version d'EGM Office à venir, qui lit
-  les pièces vectorielles des extensions). Dans certaines pièces, Willy devient un autre
+  `egmOffice.renderer` d'EGM Office est sur « Vectoriel » (EGM Office 0.58.0 ou plus récent,
+  qui lit les pièces vectorielles des extensions). Dans certaines pièces, Willy devient un autre
   personnage, avec toutes ses animations.
 - Outils : `dev/vector.html` et `tools/vector-shots.mjs` (captures de jour, de nuit et des poses),
   test des pièces vectorielles.
