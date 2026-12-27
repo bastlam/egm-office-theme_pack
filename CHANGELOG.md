@@ -1,5 +1,14 @@
 # Journal des modifications
 
+## Non publié
+
+- Chaque pièce a sa version vectorielle (`themes/vector/<id>.js`), dessinée quand le réglage
+  `egmOffice.renderer` d'EGM Office est sur « Vectoriel » (version d'EGM Office à venir, qui lit
+  les pièces vectorielles des extensions). Dans certaines pièces, Willy devient un autre
+  personnage, avec toutes ses animations.
+- Outils : `dev/vector.html` et `tools/vector-shots.mjs` (captures de jour, de nuit et des poses),
+  test des pièces vectorielles ; le CI lit la branche `dev` d'EGM Office.
+
 ## 1.3.0 — 2026-12-22
 
 - Nouvelle pièce : Casino (Willy en petit magicien).

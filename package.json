@@ -29,6 +29,7 @@
       {
         "id": "forest",
         "file": "themes/forest.js",
+        "vector": "themes/vector/forest.js",
         "label": {
           "en": "Forest",
           "fr": "Forêt",
@@ -39,6 +40,7 @@
       {
         "id": "space",
         "file": "themes/space.js",
+        "vector": "themes/vector/space.js",
         "label": {
           "en": "Spaceship",
           "fr": "Vaisseau spatial",
@@ -49,6 +51,7 @@
       {
         "id": "fantasy",
         "file": "themes/fantasy.js",
+        "vector": "themes/vector/fantasy.js",
         "label": {
           "en": "Medieval fantasy",
           "fr": "Moyen Âge fantasy",
@@ -59,6 +62,7 @@
       {
         "id": "ocean",
         "file": "themes/ocean.js",
+        "vector": "themes/vector/ocean.js",
         "label": {
           "en": "Under the sea",
           "fr": "Fond marin",
@@ -69,6 +73,7 @@
       {
         "id": "pirate",
         "file": "themes/pirate.js",
+        "vector": "themes/vector/pirate.js",
         "label": {
           "en": "Pirate ship",
           "fr": "Navire pirate",
@@ -79,6 +84,7 @@
       {
         "id": "construction",
         "file": "themes/construction.js",
+        "vector": "themes/vector/construction.js",
         "label": {
           "en": "Construction site",
           "fr": "Chantier",
@@ -89,6 +95,7 @@
       {
         "id": "mountain",
         "file": "themes/mountain.js",
+        "vector": "themes/vector/mountain.js",
         "label": {
           "en": "Mountain",
           "fr": "Montagne",
@@ -99,6 +106,7 @@
       {
         "id": "farwest",
         "file": "themes/farwest.js",
+        "vector": "themes/vector/farwest.js",
         "label": {
           "en": "Far West",
           "fr": "Far West",
@@ -109,6 +117,7 @@
       {
         "id": "mine",
         "file": "themes/mine.js",
+        "vector": "themes/vector/mine.js",
         "label": {
           "en": "Mine",
           "fr": "Mine",
@@ -119,6 +128,7 @@
       {
         "id": "racing",
         "file": "themes/racing.js",
+        "vector": "themes/vector/racing.js",
         "label": {
           "en": "Car race",
           "fr": "Course de voitures",
@@ -129,6 +139,7 @@
       {
         "id": "stadium",
         "file": "themes/stadium.js",
+        "vector": "themes/vector/stadium.js",
         "label": {
           "en": "Stadium games",
           "fr": "Jeux du stade",
@@ -139,6 +150,7 @@
       {
         "id": "cyberpunk",
         "file": "themes/cyberpunk.js",
+        "vector": "themes/vector/cyberpunk.js",
         "label": {
           "en": "Cyberpunk",
           "fr": "Cyberpunk",
@@ -149,6 +161,7 @@
       {
         "id": "hive",
         "file": "themes/hive.js",
+        "vector": "themes/vector/hive.js",
         "label": {
           "en": "Beehive",
           "fr": "Ruche",
@@ -159,6 +172,7 @@
       {
         "id": "kitchen",
         "file": "themes/kitchen.js",
+        "vector": "themes/vector/kitchen.js",
         "label": {
           "en": "Restaurant kitchen",
           "fr": "Cuisine de restaurant",
@@ -169,6 +183,7 @@
       {
         "id": "steampunk",
         "file": "themes/steampunk.js",
+        "vector": "themes/vector/steampunk.js",
         "label": {
           "en": "Steam workshop",
           "fr": "Atelier à vapeur",
@@ -179,6 +194,7 @@
       {
         "id": "funfair",
         "file": "themes/funfair.js",
+        "vector": "themes/vector/funfair.js",
         "label": {
           "en": "Funfair",
           "fr": "Fête foraine",
@@ -189,6 +205,7 @@
       {
         "id": "nighttrain",
         "file": "themes/nighttrain.js",
+        "vector": "themes/vector/nighttrain.js",
         "label": {
           "en": "Night train",
           "fr": "Train de nuit",
@@ -199,6 +216,7 @@
       {
         "id": "japanesegarden",
         "file": "themes/japanesegarden.js",
+        "vector": "themes/vector/japanesegarden.js",
         "label": {
           "en": "Japanese garden",
           "fr": "Jardin japonais",
@@ -209,6 +227,7 @@
       {
         "id": "polar",
         "file": "themes/polar.js",
+        "vector": "themes/vector/polar.js",
         "label": {
           "en": "Pack ice",
           "fr": "Banquise",
@@ -219,6 +238,7 @@
       {
         "id": "egypt",
         "file": "themes/egypt.js",
+        "vector": "themes/vector/egypt.js",
         "label": {
           "en": "Ancient Egypt",
           "fr": "Égypte antique",
@@ -229,6 +249,7 @@
       {
         "id": "casino",
         "file": "themes/casino.js",
+        "vector": "themes/vector/casino.js",
         "label": {
           "en": "Casino",
           "fr": "Casino",
