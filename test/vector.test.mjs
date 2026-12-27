@@ -1,4 +1,4 @@
-// Checks the vector rooms (vector/<id>.js) against EGM Office's vector-sprites.js, as its own
+// Checks the vector rooms (themes/vector/<id>.js) against EGM Office's vector-sprites.js, as its own
 // engine/vector.test.ts checks its offices: each room is filed under the extension id, draws every
 // piece and every character in every pose with finite numbers, and restores the canvas state.
 // EGM Office's media folder (branch dev): EGM_OFFICE_MEDIA, or a checkout next to this repository.
@@ -65,7 +65,7 @@ test('EGM Office media folder has the vector drawing (branch dev)', () => {
 
 test('every theme declares its vector room, a script of this extension', () => {
   for (const theme of declared) {
-    assert.equal(theme.vector, `vector/${theme.id}.js`, theme.id);
+    assert.equal(theme.vector, `themes/vector/${theme.id}.js`, theme.id);
     assert.ok(existsSync(join(root, theme.vector)), theme.vector);
   }
 });
@@ -75,7 +75,7 @@ test('each vector room is filed under the extension id and draws every piece', (
   for (const { id } of declared) {
     const name = `${source}/${id}`;
     const D = V.THEMES[name];
-    assert.ok(D, `${id}: vector/${id}.js calls V.addTheme('${id}', …)`);
+    assert.ok(D, `${id}: themes/vector/${id}.js calls V.addTheme('${id}', …)`);
     assert.equal(V.THEMES[id], undefined, `${id}: filed under the extension id only`);
     S.setTheme(name);
     for (const key of ['floor', 'wall', 'rug', 'aquarium', 'lamp', 'plant', 'chair', 'desk', 'envelope']) {

@@ -2,7 +2,7 @@
 
 ## Non publié
 
-- Chaque pièce a sa version vectorielle (`vector/<id>.js`), dessinée quand le réglage
+- Chaque pièce a sa version vectorielle (`themes/vector/<id>.js`), dessinée quand le réglage
   `egmOffice.renderer` d'EGM Office est sur « Vectoriel » (version d'EGM Office à venir, qui lit
   les pièces vectorielles des extensions). Dans certaines pièces, Willy devient un autre
   personnage, avec toutes ses animations.

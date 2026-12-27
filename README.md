@@ -71,7 +71,7 @@ L'installation ne change rien d'elle-même : les thèmes sont proposés, jamais 
 ## Développer
 
 - Un fichier par thème dans [`themes/`](themes) (pixel art) et sa version vectorielle dans
-  [`vector/`](vector), déclarée par la clé `vector`. Ils sont écrits selon les guides d'EGM Office
+  [`themes/vector/`](themes/vector), déclarée par la clé `vector`. Ils sont écrits selon les guides d'EGM Office
   [`README.md`](https://github.com/bastlam/egm-vscode-copilot/blob/main/office/media/themes/README.md)
   et [`COMPANY-THEMES.md`](https://github.com/bastlam/egm-vscode-copilot/blob/main/office/media/themes/COMPANY-THEMES.md)
   (contrat `themesApi: 1`), et déclaré dans `package.json` sous `egmOffice.themes` (nom en
