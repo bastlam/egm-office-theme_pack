@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 1.4.1 — 2026-12-29
+
+- Bateau pirate (vectoriel) : le bord du tonneau ne passe plus devant le poisson qui nage.
+
 ## 1.4.0 — 2026-12-27
 
 - Chaque pièce a sa version vectorielle (`themes/vector/<id>.js`), dessinée quand le réglage
