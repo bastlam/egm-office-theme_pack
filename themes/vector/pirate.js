@@ -125,6 +125,8 @@
     barrel(c, x, y + 3.4, 40, 18, [0.28, 0.72], R.iron);
     // The water, ripples, the Goldfish at the surface.
     c.fillStyle = down(c, y + 1.6, y + 5.2, R.glass, R.water); c.beginPath(); c.ellipse(x + 20, y + 3.4, 18.6, 1.8, 0, 0, TAU); c.fill();
+    // The far rim of the butt, behind the Goldfish.
+    c.strokeStyle = R.railDark; c.lineWidth = 0.6; c.beginPath(); c.ellipse(x + 20, y + 3.4, 19.4, 2.2, 0, Math.PI, TAU); c.stroke();
     const right = Math.cos(t / 1100) > 0;
     const fx = x + 20 + Math.sin(t / 1100) * 11;
     c.save(); c.beginPath(); c.rect(x - 2, y - 6, 44, 9.6); c.clip();
@@ -141,9 +143,8 @@
       c.beginPath(); c.ellipse(fx, y + 3.6, 2 + k * 6, 0.4 + k * 0.6, 0, 0, TAU); c.stroke();
       c.globalAlpha = 1;
     }
-    // The rim of the butt.
+    // The near rim of the butt, in front of the water.
     c.strokeStyle = R.barrelDark; c.lineWidth = 1.4; c.beginPath(); c.ellipse(x + 20, y + 3.4, 19.4, 2.2, 0, 0, Math.PI); c.stroke();
-    c.strokeStyle = R.railDark; c.lineWidth = 0.6; c.beginPath(); c.ellipse(x + 20, y + 3.4, 19.4, 2.2, 0, Math.PI, TAU); c.stroke();
     box(c, x + 18, y + 13.4, 4, 2.4, 0.6, R.iron); box(c, x + 19.2, y + 15.4, 1.6, 1.6, 0.4, R.ironLight);
   }
 
